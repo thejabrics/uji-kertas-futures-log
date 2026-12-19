@@ -1,0 +1,118 @@
+# Log Uji Kertas Futures TP Kecil — 17-30 Des 2026
+
+Saldo kertas awal: 2,75 USDT. Leverage kertas 5x, notional 13,76 USDT.
+TP/SL ±0,60% (±0,083 USDT), fee round trip 0,0138 USDT, funding 0,0014 USDT bila melewati jam funding.
+Uang asli tidak disentuh. Bukan saran keuangan.
+
+## 17 Des 2026 (hari 1) — sesi 19:00 WIB
+
+Posisi terbuka dari hari sebelumnya: tidak ada (hari pertama uji).
+
+Konteks makro terverifikasi sebelum sinyal:
+- DXY 106,28-106,65, tertinggi 21 bulan; yield UST 10 th 4,91%; Fed naik 25 bp 9 Des ke 4,00-4,25%, probabilitas naik lagi Jan 80,4% (CME FedWatch via Reuters 17 Des).
+- Keputusan BoE 19:00 WIB dan ECB 20:15 WIB 17 Des; kenaikan 25 bp keduanya sudah terprice (ECB ke 2,75%, BoE ke 4,25% peluang 74-76%).
+- BTC rebound ke 45.751,64 USDT 11:54 UTC (+3,98% hari itu, low 42.507) di tengah outflow ETF spot AS 5 sesi beruntun total 1,06 miliar USD (16 Des -281,6 jt USD, Farside); likuidasi 24 jam 197 jt USD, 53% posisi short (squeeze).
+- XAU 3.677,83 USD 11:10 UTC, rebound dari low dua minggu 3.612,80-3.614 (16 Des), resistansi 3.700-3.706, pivot harian ±3.659.
+
+### Sinyal #1 — XAUUSDT SHORT (aktif)
+- Waktu catat: 17 Des 2026 19:00 WIB. Entry kertas: 3.677,83.
+- TP: 3.655,76 (-0,60%). SL: 3.699,90 (+0,60%).
+- Pemicu makro tertulis: DXY tertinggi 21 bulan + yield 4,91% + Fed hawkish menekan emas non-yield; rebound emas masuk resistansi 3.700 menjelang BoE/ECB.
+- Invalidasi: harga tembus dan bertahan di atas 3.700 (SL 3.699,90).
+- Status: TERBUKA. Hasil: —
+
+### Sinyal #2 — BTCUSDT SHORT (aktif)
+- Waktu catat: 17 Des 2026 19:00 WIB. Entry kertas: 45.751,64.
+- TP: 45.477,13 (-0,60%). SL: 46.026,15 (+0,60%).
+- Pemicu makro tertulis: rebound +3,98% adalah short squeeze (105 jt USD short terlikuidasi) melawan outflow ETF 5 hari 1,06 miliar USD dan DXY tertinggi 21 bulan; struktur lower-high di bawah MA20 49.948,73.
+- Invalidasi: tembus resistansi 46.146 (SL 46.026,15 lebih dulu).
+- Status: TERBUKA. Hasil: —
+
+### Sinyal #3 — XAUUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: XAU menyentuh ≥3.700,00 sebelum 22:00 WIB 17 Des 2026. Entry kertas bila terpicu: 3.700,00.
+- TP: 3.722,20 (+0,60%). SL: 3.677,80 (-0,60%).
+- Pemicu makro tertulis: breakout di atas resistansi 3.700-3.706 sesudah keputusan BoE/ECB berarti tekanan DXY gagal menahan emas; arah dibalik mengikuti breakout, bukan melawan.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = sinyal batal, tidak dihitung. Bila terpicu, invalidasi di SL 3.677,80.
+- Status: MENUNGGU PICU. Hasil: —
+
+## Ringkasan berjalan
+- Total sinyal tercatat: 2 aktif + 1 kondisional (dihitung hanya bila terpicu).
+- Posisi tertutup: 0. Menang/kalah: 0/0.
+- Saldo kertas: 2,75 USDT (belum ada hasil terealisasi; fee/funding dicatat saat posisi tertutup).
+- Drawdown maksimum sejauh ini: 0 USDT.
+
+## 18 Des 2026 (hari 2) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 1
+- Sinyal #1 XAUUSDT SHORT 3.677,83: KENA SL 3.699,90. Emas naik ke high 3.719,30 (17 Des, Finnhub OANDA) dengan lompatan terbesar 17:02–18:01 UK (00:02–01:01 WIB 18 Des) 3.686,77→3.711,37 (Forexelo); TP 3.655,76 tidak kena lebih dulu (low sesi NY 3.664,51). Hasil: -0,083 - fee 0,0138 - funding 0,0014 (melewati 23:00 WIB) = -0,0982 USDT. KALAH.
+- Sinyal #2 BTCUSDT SHORT 45.751,64: KENA SL 46.026,15. BTC high 46.493,32 (17 Des UTC, Finnhub Binance; high 02:15–02:30 waktu Beijing 18 Des = 01:15–01:30 WIB) sebelum turun ke 44.206,30; TP tidak kena lebih dulu. Hasil: -0,0982 USDT (termasuk fee + funding). KALAH.
+- Sinyal kondisional XAU LONG ≥3.700 sebelum 22:00 WIB 17 Des: TIDAK TERPICU (pukul 17:02 UK/00:02 WIB harga baru 3.686,77; penembusan 3.700 terjadi sesudah jendela). BATAL, tidak dihitung.
+
+Konteks makro terverifikasi sebelum sinyal hari 2:
+- BoJ naik 25 bp ke 1,50% (7–2, tertinggi 31 tahun, CoinDesk 18 Des); ECB naik ke 2,75%, BoE tahan 4,00% (5–4); 14 dari 20 bank sentral besar naik tahun ini.
+- DXY 105,91 (-0,15%), yield UST 10 th 4,98%, peluang Fed naik Jan ±85%; UMich final 15:00 GMT/22:00 WIB malam ini, quadruple witching AS.
+- BTC 44.535,31 USDT 11:53 UTC 18 Des (-2,55%, high 46.493,32, low 44.206,30, Finnhub Binance), gagal bertahan di atas 45.000, outflow ETF spot >1 miliar USD/5 sesi.
+- XAU 3.648,85 USD (Finnhub OANDA, snapshot terakhir), gagal close di atas 3.700 Kamis, turun menembus 3.664 sesudah BoJ, menuju penurunan mingguan kedua.
+
+### Sinyal #3 — BTCUSDT SHORT (aktif)
+- Waktu catat: 18 Des 2026 19:00 WIB. Entry kertas: 44.535,31.
+- TP: 44.268,10 (-0,60%). SL: 44.802,52 (+0,60%).
+- Pemicu makro tertulis: pengetatan global (BoJ 1,50% + ECB + Fed hawkish), yield ±5%, outflow ETF, BTC ditolak di 46.493 dan kehilangan 45.000.
+- Invalidasi: reclaim dan bertahan di atas 44.802,52 (SL).
+- Status: TERBUKA.
+
+### Sinyal #4 — XAUUSDT SHORT (aktif)
+- Waktu catat: 18 Des 2026 19:00 WIB. Entry kertas: 3.648,85.
+- TP: 3.626,96 (-0,60%). SL: 3.670,74 (+0,60%).
+- Pemicu makro tertulis: gagal close >3.700, BoJ hawkish + yield 4,98% + peluang Fed Jan ±85% menekan aset non-yield; breakdown 3.664.
+- Invalidasi: tembus kembali di atas 3.670,74 (SL).
+- Status: TERBUKA.
+
+### Sinyal #5 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥45.000,00 sebelum 22:00 WIB 18 Des 2026. Entry kertas bila terpicu: 45.000,00.
+- TP: 45.270,00 (+0,60%). SL: 44.730,00 (-0,60%).
+- Pemicu makro tertulis: reclaim 45.000 sesudah UMich berarti tekanan pengetatan gagal menahan BTC; arah dibalik mengikuti reclaim.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 44.730,00.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 18 Des 19:00 WIB
+- Total sinyal tercatat: 4 aktif/tertutup + 1 kondisional hari ini (kondisional kemarin batal, tidak dihitung).
+- Posisi tertutup: 2. Menang/kalah: 0/2. Win rate: 0%.
+- Saldo kertas: 2,5536 USDT (2,75 - 0,1964).
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 4/30, win rate 0% (target ≥63,3%), bersih -0,1964 (target >0), drawdown lulus sementara, aturan tidak diubah.
+
+## 19 Des 2026 (hari 3) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 2
+- Sinyal #3 BTCUSDT SHORT 44.535,31: KENA TP 44.268,10 lebih dulu. BTC turun ke low 43.817,80 pada jam 21:00 waktu Beijing 18 Des (20:00 WIB) sebelum rebound (HuaYu Exchange; Finnhub Binance 18 Des UTC: high 46.222, low 43.817,80, close 45.741,63). Hasil: +0,083 - fee 0,0138 = +0,0692 USDT (tertutup sebelum jam funding 23:00 WIB). MENANG.
+- Sinyal #4 XAUUSDT SHORT 3.648,85: TP 3.626,96 dan SL 3.670,74 tidak kena (sesi NY 18 Des: low 3.627,84, high 3.663,67; close Jumat 3.657,35-3.657,90, pasar emas tutup akhir pekan). Ditutup 24 jam pada 19 Des 19:00 WIB di harga penutupan 3.657,75: rugi harga 0,0336 + fee 0,0138 + funding 0,0014 = -0,0488 USDT. KALAH.
+- Sinyal #5 BTCUSDT LONG kondisional ≥45.000 sebelum 22:00 WIB 18 Des: TERPICU. Sesudah low 43.817,80, BTC melonjak ke 45.550 pada jam 22:00 Beijing (21:00 WIB) dan candle 23:00 Beijing tutup 45.371 (HuaYu Exchange), sehingga TP 45.270,00 kena pada jam yang sama. Hasil: +0,083 - fee 0,0138 = +0,0692 USDT. MENANG.
+
+Konteks makro terverifikasi sebelum sinyal hari 3:
+- BTC 47.237,63 USDT 11:56 UTC 19 Des (18:56 WIB), +6,10%, high 47.478, low 43.817,80 (Finnhub Binance); rebound dari low ±7,9% dalam ±12 jam, likuidasi short ±400 jt USD.
+- Outflow ETF spot BTC AS ±902-915 jt USD dalam seminggu s.d. Kamis (Farside via crypto.news; modest inflow Jumat tidak menutupnya); pasar AS tutup akhir pekan, tanpa dukungan kreasi ETF.
+- DXY 106,44 (dekat high 106,65), yield UST 10 th 4,98%, BoJ 1,50% (7-2, tertinggi 31 tahun), ECB 2,75%, peluang Fed naik Jan >80%.
+- Emas tutup akhir pekan di ±3.657,75, turun ±1,99% seminggu (penurunan mingguan kedua); sinyal XAU hari ini dilewati karena harga tidak bergerak s.d. Senin dan posisi akan ditutup 24 jam di harga sama dikurangi fee.
+
+### Sinyal #6 — BTCUSDT SHORT (aktif)
+- Waktu catat: 19 Des 2026 19:00 WIB. Entry kertas: 47.237,63.
+- TP: 46.954,20 (-0,60%). SL: 47.521,06 (+0,60%).
+- Pemicu makro tertulis: rebound +6,10% digerakkan likuidasi short ±400 jt USD melawan outflow ETF mingguan ±902-915 jt USD, DXY 106,44 dan yield 4,98%; akhir pekan tanpa aliran ETF, squeeze rawan kehabisan bahan di dekat high 47.478.
+- Invalidasi: tembus dan bertahan di atas 47.521,06 (SL).
+- Status: TERBUKA.
+
+### Sinyal #7 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥47.500,00 sebelum 22:00 WIB 19 Des 2026. Entry kertas bila terpicu: 47.500,00.
+- TP: 47.785,00 (+0,60%). SL: 47.215,00 (-0,60%).
+- Pemicu makro tertulis: breakout di atas high hari ini 47.478 berarti squeeze belum habis dan tekanan makro gagal menahan BTC; arah dibalik mengikuti breakout.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 47.215,00.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 19 Des 19:00 WIB
+- Total sinyal tercatat: 6 aktif/tertutup + 1 kondisional hari ini (dihitung hanya bila terpicu).
+- Posisi tertutup: 5. Menang/kalah: 2/3. Win rate: 40,0%.
+- Saldo kertas: 2,6432 USDT (2,5536 + 0,0692 + 0,0692 - 0,0488). Bersih sejak awal: -0,1068 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 6/30, win rate 40,0% (target ≥63,3%), bersih -0,1068 (target >0), drawdown lulus sementara, aturan tidak diubah.
+- Skor kelayakan aksi aktual sementara: 20/100 (naik dari 15 karena 2 kemenangan pertama, tetapi win rate dan hasil bersih masih di bawah target; jauh dari gerbang ≥80).
