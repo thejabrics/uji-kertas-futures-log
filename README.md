@@ -27,6 +27,6 @@ Gagal satu saja = strategi ditolak. Lulus uji kertas pun bukan izin trading uang
 
 ## Status terakhir
 
-Per 19 Desember 2026 19.00 WIB (hari 3): saldo kertas 2,6432 USDT, 5 posisi tertutup (2 menang/3 kalah, win rate 40,0%), hasil bersih -0,1068 USDT, drawdown maksimum 0,1964 USDT (7,14%), skor kelayakan aksi aktual sementara 20/100.
+Per 20 Desember 2026 19.00 WIB (hari 4): saldo kertas 2,7110 USDT, 6 posisi tertutup (3 menang/3 kalah, win rate 50,0%), hasil bersih -0,0390 USDT, drawdown maksimum 0,1964 USDT (7,14%), skor kelayakan aksi aktual sementara 25/100.
 
 Log diperbarui tiap hari sesudah sesi 19.00 WIB sampai evaluasi akhir 31 Desember 2026.

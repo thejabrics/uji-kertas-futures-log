@@ -116,3 +116,44 @@ Konteks makro terverifikasi sebelum sinyal hari 3:
 - Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
 - Kriteria sementara: sinyal 6/30, win rate 40,0% (target ≥63,3%), bersih -0,1068 (target >0), drawdown lulus sementara, aturan tidak diubah.
 - Skor kelayakan aksi aktual sementara: 20/100 (naik dari 15 karena 2 kemenangan pertama, tetapi win rate dan hasil bersih masih di bawah target; jauh dari gerbang ≥80).
+
+## 20 Des 2026 (hari 4) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 3
+- Sinyal #6 BTCUSDT SHORT 47.237,63: KENA TP 46.954,20. BTC high 19 Des UTC 47.279,22 (Finnhub Binance) dan high 20 Des 47.453,42, keduanya di bawah SL 47.521,06; low 20 Des 46.147,98 menembus TP. Hasil: +0,083 - fee 0,0138 - funding 0,0014 (melewati jam funding 23:00 WIB) = +0,0678 USDT. MENANG.
+- Sinyal #7 BTCUSDT LONG kondisional ≥47.500,00 sebelum 22:00 WIB 19 Des: TIDAK TERPICU (high hari itu 47.279,22-47.437,54, di bawah 47.500). BATAL, tidak dihitung.
+
+Konteks makro terverifikasi sebelum sinyal hari 4:
+- BTC 46.510,10 USDT 11:53 UTC 20 Des (18:53 WIB), -1,57% hari itu, high 47.453,42, low 46.147,98 (Finnhub Binance); squeeze Sabtu (+2,95%, likuidasi short BTC+ETH ±313 jt USD) memudar di likuiditas akhir pekan tipis.
+- Outflow ETF spot BTC AS mingguan 14-18 Des -902,4 jt USD; inflow Jumat +12,55 jt USD mengakhiri 6 sesi outflow ±1,15 miliar USD, hanya ±1% dari yang keluar.
+- DXY 106,45 (kenaikan mingguan ke-8), yield UST 10 th 4,98%, peluang Fed naik Jan ±85%, BoJ 1,50%; PCE November AS Rabu 23 Des; Brent tutup Jumat 90,01 USD dengan risiko Hormuz belum terverifikasi.
+- Emas tutup akhir pekan ±3.657,75; sinyal XAU dilewati (pasar buka lagi Senin pagi WIB).
+
+### Sinyal #8 — BTCUSDT SHORT (aktif)
+- Waktu catat: 20 Des 2026 19:00 WIB. Entry kertas: 46.510,10.
+- TP: 46.231,04 (-0,60%). SL: 46.789,16 (+0,60%).
+- Pemicu makro tertulis: squeeze akhir pekan memudar (-1,57% hari ini) melawan outflow ETF mingguan -902,4 jt USD, DXY 106,45 dan yield 4,98%; tanpa aliran ETF s.d. Senin, rebound derivatif rawan lanjut turun menuju low 46.147,98.
+- Invalidasi: reclaim dan bertahan di atas 46.789,16 (SL).
+- Status: TERBUKA.
+
+### Sinyal #9 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥47.000,00 sebelum 22:00 WIB 20 Des 2026. Entry kertas bila terpicu: 47.000,00.
+- TP: 47.282,00 (+0,60%). SL: 46.718,00 (-0,60%).
+- Pemicu makro tertulis: reclaim 47.000 di malam Minggu berarti squeeze belum habis dan tekanan makro gagal menahan BTC; arah dibalik mengikuti reclaim.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 46.718,00.
+- Status: MENUNGGU PICU.
+
+### Sinyal #10 — BTCUSDT SHORT kondisional breakdown (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≤46.200,00 sebelum 22:00 WIB 20 Des 2026. Entry kertas bila terpicu: 46.200,00.
+- TP: 45.922,80 (-0,60%). SL: 46.477,20 (+0,60%).
+- Pemicu makro tertulis: breakdown di bawah low hari ini 46.147,98-46.200 mengonfirmasi squeeze gagal total di likuiditas tipis; arah mengikuti breakdown (TP sinyal #8 di 46.231,04 kena lebih dulu, jadi tidak ada tumpang tindih posisi).
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 46.477,20.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 20 Des 19:00 WIB
+- Total sinyal tercatat: 7 aktif/tertutup + 2 kondisional hari ini (dihitung hanya bila terpicu). Kebutuhan sisa: 23 sinyal dalam 10 hari (2,3/hari) untuk mencapai 30.
+- Posisi tertutup: 6. Menang/kalah: 3/3. Win rate: 50,0%.
+- Saldo kertas: 2,7110 USDT (2,6432 + 0,0678). Bersih sejak awal: -0,0390 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 7/30, win rate 50,0% (target ≥63,3%), bersih -0,0390 (target >0), drawdown lulus sementara, aturan tidak diubah.
+- Skor kelayakan aksi aktual sementara: 25/100 (naik dari 20 karena win rate 50% dan kerugian bersih menyempit ke -0,0390, tetapi masih di bawah impas 58,3% dan jauh dari gerbang ≥80).
