@@ -157,3 +157,44 @@ Konteks makro terverifikasi sebelum sinyal hari 4:
 - Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
 - Kriteria sementara: sinyal 7/30, win rate 50,0% (target ≥63,3%), bersih -0,0390 (target >0), drawdown lulus sementara, aturan tidak diubah.
 - Skor kelayakan aksi aktual sementara: 25/100 (naik dari 20 karena win rate 50% dan kerugian bersih menyempit ke -0,0390, tetapi masih di bawah impas 58,3% dan jauh dari gerbang ≥80).
+
+## 21 Des 2026 (hari 5) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 4
+- Sinyal #8 BTCUSDT SHORT 46.510,10: KENA SL 46.789,16. Candle jam 12:00 UTC 20 Des (19:00 WIB) high 46.600,67, lalu jam 13:00 UTC high 47.442,16 menembus SL sebelum TP 46.231,04 (StatMuse hourly; Finnhub Binance 20 Des UTC: high 47.442,16, low 45.738, close 46.442,97). Hasil: -0,083 - fee 0,0138 = -0,0968 USDT (tertutup sebelum jam funding 23:00 WIB). KALAH.
+- Sinyal #9 BTCUSDT LONG kondisional ≥47.000,00 sebelum 22:00 WIB 20 Des: TERPICU jam 13:00 UTC (20:00 WIB), high 47.442,16 juga menembus TP 47.282,00 pada jam yang sama. Hasil: +0,083 - fee 0,0138 = +0,0692 USDT. MENANG.
+- Sinyal #10 BTCUSDT SHORT kondisional breakdown ≤46.200,00 sebelum 22:00 WIB 20 Des: TERPICU jam 14:00 UTC (21:00 WIB), low 45.900,00 juga menembus TP 45.922,80 pada jam yang sama (urutan turun melewati entry 46.200 lalu TP). Hasil: +0,083 - fee 0,0138 = +0,0692 USDT. MENANG. Catatan audit: asumsi tertulis bahwa TP #8 kena lebih dulu terbukti salah (SL #8 kena lebih dulu), tetapi syarat picu #10 tetap terpenuhi dalam jendela, jadi sinyal dihitung sesuai aturan.
+
+Konteks makro terverifikasi sebelum sinyal hari 5:
+- BTC 45.181,71 USDT 11:55 UTC 21 Des (18:55 WIB), -2,862% (Finnhub Binance), low hari itu 44.900,01; BTC kehilangan 46.000 Senin pagi, support 45.260 jebol, Fear & Greed 14 (extreme fear), likuidasi long 97,1 jt USD vs short 44,7 jt USD/24 jam (CoinGlass via Bitget).
+- Outflow ETF spot BTC AS 14-18 Des -902,4 jt USD, Desember -1,71 miliar USD; inflow Jumat +12,6 jt USD hanya ±1,4% dari yang keluar (Farside). Inflasi PCE November AS Rabu 23 Des, peluang Fed naik Jan ±84% (CME FedWatch via CNBC/FinanceFeeds).
+- XAU ±3.650,05 USD 12:00 UTC 21 Des, -0,12% (Trading Economics), sesudah high hari itu ±3.690,31 gagal bertahan; DXY 106,35, yield UST 10 th 4,979% (KenMacro 07:15 UK).
+
+### Sinyal #11 — XAUUSDT SHORT (aktif)
+- Waktu catat: 21 Des 2026 19:00 WIB. Entry kertas: 3.650,05.
+- TP: 3.628,15 (-0,60%). SL: 3.671,95 (+0,60%).
+- Pemicu makro tertulis: emas ditolak dari high 3.690,31 di bawah DXY 106,35 dan yield 4,979% dengan peluang Fed naik Jan ±84% menjelang PCE 23 Des; aset non-yield tertekan.
+- Invalidasi: reclaim dan bertahan di atas 3.671,95 (SL).
+- Status: TERBUKA.
+
+### Sinyal #12 — BTCUSDT SHORT (aktif)
+- Waktu catat: 21 Des 2026 19:00 WIB. Entry kertas: 45.181,71.
+- TP: 44.910,62 (-0,60%). SL: 45.452,80 (+0,60%).
+- Pemicu makro tertulis: breakdown di bawah 46.000 dan support 45.260 Senin, outflow ETF mingguan -902,4 jt USD dan Desember -1,71 miliar USD, likuidasi long 97,1 jt USD, yield 4,979% menjelang PCE; aliran institusi belum kembali.
+- Invalidasi: reclaim dan bertahan di atas 45.452,80 (SL).
+- Status: TERBUKA.
+
+### Sinyal #13 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥45.600,00 sebelum 22:00 WIB 21 Des 2026. Entry kertas bila terpicu: 45.600,00.
+- TP: 45.873,60 (+0,60%). SL: 45.326,40 (-0,60%).
+- Pemicu makro tertulis: reclaim 45.600 sesudah extreme fear 14 dan likuidasi long 97,1 jt USD berarti tekanan jual gagal menahan BTC; arah dibalik mengikuti reclaim.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 45.326,40.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 21 Des 19:00 WIB
+- Total sinyal tercatat: 9 tertutup + 2 aktif + 1 kondisional hari ini (kondisional dihitung hanya bila terpicu; total terhitung 11 bila terpicu, 10 bila tidak). Kebutuhan sisa menuju 30: 19-20 sinyal dalam 9 hari (22-30 Des).
+- Posisi tertutup: 9. Menang/kalah: 5/4. Win rate: 55,6%.
+- Saldo kertas: 2,7526 USDT (2,7110 - 0,0968 + 0,0692 + 0,0692). Bersih sejak awal: +0,0026 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 9/30 tertutup (11 terhitung maks), win rate 55,6% (target ≥63,3%, masih di bawah impas 58,3%), bersih +0,0026 (target >0, lulus sementara tipis), drawdown lulus sementara, aturan tidak diubah.
+- Skor kelayakan aksi aktual sementara: 30/100 (naik dari 25 karena saldo kembali di atas awal dan 2 dari 3 sinyal hari 4 menang, tetapi win rate masih di bawah impas dan sampel 9 jauh dari 30; jauh dari gerbang ≥80).
