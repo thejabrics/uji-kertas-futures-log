@@ -198,3 +198,44 @@ Konteks makro terverifikasi sebelum sinyal hari 5:
 - Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
 - Kriteria sementara: sinyal 9/30 tertutup (11 terhitung maks), win rate 55,6% (target ≥63,3%, masih di bawah impas 58,3%), bersih +0,0026 (target >0, lulus sementara tipis), drawdown lulus sementara, aturan tidak diubah.
 - Skor kelayakan aksi aktual sementara: 30/100 (naik dari 25 karena saldo kembali di atas awal dan 2 dari 3 sinyal hari 4 menang, tetapi win rate masih di bawah impas dan sampel 9 jauh dari 30; jauh dari gerbang ≥80).
+
+## 22 Des 2026 (hari 6) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 5
+- Sinyal #11 XAUUSDT SHORT 3.650,05: KENA TP 3.628,15 lebih dulu. Candle 13:00 UTC 21 Des low 3.626,26, high sesudah entry 3.646,83 di bawah SL 3.671,95 (gold-pricex hourly); emas tutup Senin ±3.618,69. Hasil: +0,083 - fee 0,0138 = +0,0692 USDT (tertutup sebelum jam funding 23:00 WIB). MENANG.
+- Sinyal #12 BTCUSDT SHORT 45.181,71: KENA TP 44.910,62. BTC turun bertahap sesudah entry (16:00 UTC 45.228,7; 17:00 UTC 44.852; low 21 Des 44.468, Finnhub Binance/SwoleCharts), SL 45.452,80 tidak kena. Hasil: +0,083 - fee 0,0138 - funding 0,0014 (melewati 23:00 WIB) = +0,0678 USDT. MENANG.
+- Sinyal #13 BTCUSDT LONG kondisional ≥45.600,00 sebelum 22:00 WIB 21 Des: TIDAK TERPICU (harga tertinggi sesudah 19:00 WIB ±45.338). BATAL, tidak dihitung.
+
+Konteks makro terverifikasi sebelum sinyal hari 6:
+- BTC 45.391,92 USDT 11:55 UTC 22 Des (18:55 WIB), +0,448%, high 45.917,13, low 44.468 (Finnhub Binance); rebound dari low Senin belum merebut 46.000.
+- Outflow ETF spot BTC AS Senin 21 Des -216,6 jt USD (IBIT -102,0, FBTC -100,8; Farside), lima sesi 15-21 Des -825,8 jt USD; PCE November AS Rabu 23 Des, peluang Fed naik Jan ±83-85% (CME FedWatch).
+- XAU 3.586,15 USD 11:51 UTC 22 Des, -1,13%, di bawah 3.600, low sesi ±3.583,53 (gold-pricex/goldticker); DXY ±106,25-106,31, yield UST 10 th 5,005-5,02% (di atas 5%), CB Consumer Confidence 22:00 WIB malam ini.
+
+### Sinyal #14 — BTCUSDT SHORT (aktif)
+- Waktu catat: 22 Des 2026 19:00 WIB. Entry kertas: 45.391,92.
+- TP: 45.119,57 (-0,60%). SL: 45.664,27 (+0,60%).
+- Pemicu makro tertulis: rebound dari low 44.468 melawan outflow ETF Senin -216,6 jt USD, yield di atas 5% dan PCE 23 Des dengan peluang Fed naik Jan ±83-85%; 46.000 belum direbut.
+- Invalidasi: reclaim dan bertahan di atas 45.664,27 (SL).
+- Status: TERBUKA.
+
+### Sinyal #15 — XAUUSDT SHORT (aktif)
+- Waktu catat: 22 Des 2026 19:00 WIB. Entry kertas: 3.586,15.
+- TP: 3.564,63 (-0,60%). SL: 3.607,67 (+0,60%).
+- Pemicu makro tertulis: emas jebol di bawah 3.600 ke low tiga minggu dengan yield 10 th di atas 5% dan DXY ±106,3 menjelang PCE 23 Des; aset non-yield tertekan.
+- Invalidasi: reclaim dan bertahan di atas 3.607,67 (SL).
+- Status: TERBUKA.
+
+### Sinyal #16 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥46.000,00 sebelum 22:00 WIB 22 Des 2026. Entry kertas bila terpicu: 46.000,00.
+- TP: 46.276,00 (+0,60%). SL: 45.724,00 (-0,60%).
+- Pemicu makro tertulis: reclaim 46.000 berarti tekanan outflow ETF dan yield gagal menahan BTC; arah dibalik mengikuti reclaim.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 45.724,00.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 22 Des 19:00 WIB
+- Total sinyal tercatat: 11 tertutup + 2 aktif + 1 kondisional hari ini (kondisional dihitung hanya bila terpicu). Kebutuhan sisa menuju 30: 16-17 sinyal dalam 8 hari (23-30 Des).
+- Posisi tertutup: 11. Menang/kalah: 7/4. Win rate: 63,6%.
+- Saldo kertas: 2,8896 USDT (2,7526 + 0,0692 + 0,0678). Bersih sejak awal: +0,1396 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 11/30 tertutup, win rate 63,6% (target ≥63,3%, lulus sementara tipis), bersih +0,1396 (target >0), drawdown lulus sementara, aturan tidak diubah.
+- Skor kelayakan aksi aktual sementara: 40/100 (naik dari 30 karena win rate melewati target dan bersih +0,1396, tetapi sampel 11/30 dan margin win rate hanya 0,3 poin; jauh dari gerbang ≥80, bukan izin trading uang asli).
