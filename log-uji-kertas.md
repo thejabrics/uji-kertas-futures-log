@@ -239,3 +239,44 @@ Konteks makro terverifikasi sebelum sinyal hari 6:
 - Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
 - Kriteria sementara: sinyal 11/30 tertutup, win rate 63,6% (target ≥63,3%, lulus sementara tipis), bersih +0,1396 (target >0), drawdown lulus sementara, aturan tidak diubah.
 - Skor kelayakan aksi aktual sementara: 40/100 (naik dari 30 karena win rate melewati target dan bersih +0,1396, tetapi sampel 11/30 dan margin win rate hanya 0,3 poin; jauh dari gerbang ≥80, bukan izin trading uang asli).
+
+## 23 Des 2026 (hari 7) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 6
+- Sinyal #14 BTCUSDT SHORT 45.391,92: KENA TP 45.119,57 lebih dulu. BTC turun ke 45.097,86 pada 14:00 UTC 22 Des (21:00 WIB, CF Benchmarks BRTI) sebelum lonjakan malam AS; SL 45.664,27 tidak kena lebih dulu. Hasil: +0,083 - fee 0,0138 = +0,0692 USDT (tertutup sebelum jam funding 23:00 WIB). MENANG.
+- Sinyal #15 XAUUSDT SHORT 3.586,15: KENA SL 3.607,67. Emas low 3.567,73-3.570,14 pada 13:00 UTC 22 Des (di atas TP 3.564,63), lalu rebound ke high 3.620,25 pada 14:00 UTC (21:00 WIB, gold-pricex hourly) menembus SL. Hasil: -0,083 - fee 0,0138 = -0,0968 USDT (tertutup sebelum jam funding 23:00 WIB). KALAH.
+- Sinyal #16 BTCUSDT LONG kondisional ≥46.000,00 sebelum 22:00 WIB 22 Des: TIDAK TERPICU. Harga 12:00-15:00 UTC 22 Des berkisar 45.097,86-45.440,06 (CF Benchmarks); lonjakan menembus 46.000 baru terjadi 15:25 ET 22 Des (03:25 WIB 23 Des), sesudah jendela. BATAL, tidak dihitung.
+
+Konteks makro terverifikasi sebelum sinyal hari 7:
+- BTC 47.264,61 USDT 11:55 UTC 23 Des (18:55 WIB), +4,12%, high 24 jam 49.588, low 44.952,53 (Finnhub Binance); lonjakan +6,6% Selasa sore AS digerakkan likuidasi short, kini mundur ±4,7% dari high.
+- Outflow ETF spot BTC AS Selasa 22 Des -77,3 jt USD (Farside), Desember total -2.000,5 jt USD; harga naik tanpa aliran institusi kembali.
+- PCE November AS rilis 20:30 WIB malam ini: konsensus core +0,2% m/m, 3,3-3,4% y/y; peluang Fed naik 25 bp Januari 83-85% (CME FedWatch). XAU 3.601,52 USD, dekat low 15 bulan, tertahan penurunan tiga hari (Trading Economics).
+
+### Sinyal #17 — BTCUSDT SHORT (aktif)
+- Waktu catat: 23 Des 2026 19:00 WIB. Entry kertas: 47.264,61.
+- TP: 46.981,02 (-0,60%). SL: 47.548,20 (+0,60%).
+- Pemicu makro tertulis: squeeze +6,6% melawan outflow ETF -77,3 jt USD (Desember -2,0 miliar USD) sudah mundur dari high 49.588 menjelang PCE 20:30 WIB dengan peluang Fed naik Jan 83-85%; bahan likuidasi short menipis.
+- Invalidasi: reclaim dan bertahan di atas 47.548,20 (SL).
+- Status: TERBUKA.
+
+### Sinyal #18 — XAUUSDT SHORT (aktif)
+- Waktu catat: 23 Des 2026 19:00 WIB. Entry kertas: 3.601,52.
+- TP: 3.579,91 (-0,60%). SL: 3.623,13 (+0,60%).
+- Pemicu makro tertulis: emas tertahan dekat low 15 bulan di bawah yield ±5% dan peluang Fed naik Jan 83-85% menjelang PCE; rebound dari low 3.567,73 belum merebut 3.620.
+- Invalidasi: reclaim dan bertahan di atas 3.623,13 (SL).
+- Status: TERBUKA.
+
+### Sinyal #19 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥48.200,00 sebelum 22:00 WIB 23 Des 2026. Entry kertas bila terpicu: 48.200,00.
+- TP: 48.489,20 (+0,60%). SL: 47.910,80 (-0,60%).
+- Pemicu makro tertulis: reclaim 48.200 sesudah PCE berarti tekanan outflow ETF dan Fed gagal menahan BTC; arah dibalik mengikuti reclaim.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 47.910,80.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 23 Des 19:00 WIB
+- Total sinyal tercatat: 13 tertutup + 2 aktif + 1 kondisional hari ini (kondisional dihitung hanya bila terpicu). Kebutuhan sisa menuju 30: 14-15 sinyal dalam 7 hari (24-30 Des).
+- Posisi tertutup: 13. Menang/kalah: 8/5. Win rate: 61,5%.
+- Saldo kertas: 2,8620 USDT (2,8896 + 0,0692 - 0,0968). Bersih sejak awal: +0,1120 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 13/30 tertutup, win rate 61,5% (target ≥63,3%, turun di bawah target), bersih +0,1120 (target >0), drawdown lulus sementara, aturan tidak diubah.
+- Skor kelayakan aksi aktual sementara: 35/100 (turun dari 40 karena win rate jatuh ke 61,5% di bawah target 63,3% dan sampel baru 13/30; jauh dari gerbang ≥80, bukan izin trading uang asli).
