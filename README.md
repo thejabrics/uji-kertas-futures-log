@@ -27,6 +27,6 @@ Gagal satu saja = strategi ditolak. Lulus uji kertas pun bukan izin trading uang
 
 ## Status terakhir
 
-Per 24 Desember 2026 19.00 WIB (hari 8): saldo kertas 3,0004 USDT, 15 posisi tertutup (10 menang/5 kalah, win rate 66,7%), hasil bersih +0,2504 USDT, drawdown maksimum 0,1964 USDT (7,14%), skor kelayakan aksi aktual sementara 45/100. Sinyal baru hari 8: #20 BTC SHORT 48.300,67, #21 XAU SHORT 3.660,23, #22 BTC LONG kondisional ≥48.800 sebelum 22.00 WIB.
+Per 25 Desember 2026 19.00 WIB (hari 9): saldo kertas 3,0420 USDT, 18 posisi tertutup (12 menang/6 kalah, win rate 66,7%), hasil bersih +0,2920 USDT, drawdown maksimum 0,1964 USDT (7,14%), skor kelayakan aksi aktual sementara 50/100. Sinyal tertutup hari 8: #20 BTC SHORT kena SL (-0,0968), #21 XAU SHORT kena TP (+0,0692), #22 BTC LONG kondisional terpicu dan kena TP (+0,0692). Sinyal baru hari 9: #23 BTC SHORT 50.273,20, #24 XAU SHORT 3.637,16, #25 BTC LONG kondisional ≥51.000 sebelum 22.00 WIB.
 
 Log diperbarui tiap hari sesudah sesi 19.00 WIB sampai evaluasi akhir 31 Desember 2026.
