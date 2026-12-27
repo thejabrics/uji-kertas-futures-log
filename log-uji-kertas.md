@@ -406,3 +406,46 @@ Konteks makro terverifikasi sebelum sinyal hari 10:
 - Kriteria sementara: sinyal 20/30 tertutup, win rate 65,0% (target ≥63,3%, lulus sementara), bersih +0,3362 (target >0), drawdown lulus sementara, aturan tidak diubah. Untuk lulus final pada 30 sinyal dibutuhkan minimal 19 menang, yaitu minimal 6 menang dari 10 sinyal tertutup berikutnya.
 - Skor kelayakan aksi aktual sementara: 55/100 (naik dari 50 karena sampel 20, win rate 65,0% di atas target dan bersih +0,3362, tetapi sampel belum 30 dan margin win rate 1,7 poin; jauh dari gerbang ≥80, bukan izin trading uang asli).
 - Peringkat instrumen sejauh ini: BTC 10 menang/3 kalah dari 13 tertutup (win rate 76,9%) jauh di atas XAU 3 menang/4 kalah dari 7 tertutup (win rate 42,9%); XAU tertahan pasar tutup libur/akhir pekan dan yield.
+
+## 27 Des 2026 (hari 11) — sesi 19:00 WIB
+
+### Penutupan sinyal hari 10
+- Sinyal #26 BTCUSDT SHORT 49.298,82: KENA SL 49.594,61. Semalam BTC berkonsolidasi 49.250-49.550 lalu naik ke 49.734 pada jam 02:00 Beijing 27 Des (01:00 WIB, HuaYu Exchange), menembus SL sebelum TP 49.003,03 (low 48.967 baru sesudah 06:00 Beijing/05:00 WIB). Hasil: -0,083 - fee 0,0138 - funding 0,0014 (melewati 23:00 WIB) = -0,0982 USDT. KALAH.
+- Sinyal #27 BTCUSDT LONG kondisional ≥50.200,00 sebelum 22:00 WIB 26 Des: TIDAK TERPICU (rentang malam 49.250-49.550). BATAL, tidak dihitung.
+- Sinyal #28 BTCUSDT SHORT kondisional breakdown ≤48.650,00 sebelum 22:00 WIB 26 Des: TIDAK TERPICU (low malam 49.250). BATAL, tidak dihitung.
+
+Konteks makro terverifikasi sebelum sinyal hari 11:
+- BTC 50.076,51 USDT 11:58 UTC 27 Des (18:58 WIB), +1,6147%, high 50.228,04, low 48.966,67 (Finnhub Binance); merebut kembali 50.000 Minggu malam di likuiditas akhir pekan tipis.
+- IRGC Iran menyatakan empat tanker minyak meledak/terbakar kena ranjau laut di Selat Hormuz Jumat; saham AS, emas, dan minyak tutup akhir pekan sehingga dampaknya belum terprice di pembukaan Senin (VarsCoin 27 Des).
+- ETF spot BTC AS inflow +281,7 jt USD Kamis 24 Des (IBIT +135,7, FBTC +140,8), pekan libur net +7,6 jt USD, Desember tetap sekitar -1,7 s.d. -2,0 miliar USD; aliran berikutnya baru Senin 28 Des.
+- Core PCE November 3,4% y/y, peluang Fed naik 25 bp Januari ±85%, notulen FOMC 30 Des 19:00 UTC (31 Des 02:00 WIB); XAU ±3.636,99 USD tutup akhir pekan, sinyal XAU dilewati.
+
+### Sinyal #29 — BTCUSDT SHORT (aktif)
+- Waktu catat: 27 Des 2026 19:00 WIB. Entry kertas: 50.076,51.
+- TP: 49.776,05 (-0,60%). SL: 50.376,97 (+0,60%).
+- Pemicu makro tertulis: reclaim 50.000 +1,6147% di likuiditas Minggu tipis menjelang pembukaan Senin dengan risiko Hormuz belum terprice, melawan core PCE 3,4% dan peluang Fed naik Jan ±85%; inflow ETF satu sesi belum membalik outflow Desember.
+- Invalidasi: tembus dan bertahan di atas 50.376,97 (SL).
+- Status: TERBUKA.
+
+### Sinyal #30 — BTCUSDT LONG kondisional (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≥50.500,00 sebelum 22:00 WIB 27 Des 2026. Entry kertas bila terpicu: 50.500,00.
+- TP: 50.803,00 (+0,60%). SL: 50.197,00 (-0,60%).
+- Pemicu makro tertulis: breakout di atas 50.500 Minggu malam berarti tekanan Fed/Hormuz gagal menahan BTC; arah dibalik mengikuti breakout.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 50.197,00.
+- Status: MENUNGGU PICU.
+
+### Sinyal #31 — BTCUSDT SHORT kondisional breakdown (pra-registrasi, hanya dihitung bila terpicu)
+- Syarat picu: BTC menyentuh ≤49.500,00 sebelum 22:00 WIB 27 Des 2026. Entry kertas bila terpicu: 49.500,00.
+- TP: 49.203,00 (-0,60%). SL: 49.797,00 (+0,60%).
+- Pemicu makro tertulis: breakdown di bawah 49.500 mengonfirmasi reclaim 50.000 gagal di likuiditas tipis menjelang risiko Hormuz Senin; arah mengikuti breakdown.
+- Invalidasi: tidak terpicu s.d. 22:00 WIB = batal, tidak dihitung. Bila terpicu, invalidasi di SL 49.797,00.
+- Status: MENUNGGU PICU.
+
+## Ringkasan berjalan per 27 Des 19:00 WIB
+- Total sinyal tercatat: 21 tertutup + 1 aktif + 2 kondisional hari ini (kondisional dihitung hanya bila terpicu). Kebutuhan sisa menuju 30: 6-8 sinyal dalam 3 hari (28-30 Des).
+- Posisi tertutup: 21. Menang/kalah: 13/8. Win rate: 61,9%.
+- Saldo kertas: 2,9880 USDT (3,0862 - 0,0982). Bersih sejak awal: +0,2380 USDT.
+- Drawdown maksimum: 0,1964 USDT (7,14% dari 2,75; batas lulus <0,55 USDT/20%).
+- Kriteria sementara: sinyal 21/30 tertutup, win rate 61,9% (target ≥63,3%, di bawah target), bersih +0,2380 (target >0), drawdown lulus sementara, aturan tidak diubah. Untuk lulus final pada 30 sinyal dibutuhkan minimal 19 menang, yaitu minimal 6 menang dari 9 sinyal tertutup berikutnya.
+- Skor kelayakan aksi aktual sementara: 50/100 (turun dari 55 karena kekalahan #26 menurunkan win rate ke 61,9% di bawah target dan kedua kondisional batal; jauh dari gerbang ≥80, bukan izin trading uang asli).
+- Peringkat instrumen sejauh ini: BTC 10 menang/4 kalah dari 14 tertutup (win rate 71,4%) di atas XAU 3 menang/4 kalah dari 7 tertutup (win rate 42,9%).
